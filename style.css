@@ -778,3 +778,80 @@ button:focus-visible {
         margin: 10px 0 0;
     }
 }
+
+
+/* CONTACT CARDS */
+.contact-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 38px;
+    text-align: left;
+}
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    padding: 25px 22px;
+    background: rgba(15, 23, 42, 0.72);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(56, 189, 248, 0.55);
+    background: rgba(30, 58, 138, 0.16);
+}
+
+.contact-card-icon {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    margin-bottom: 20px;
+    color: var(--cyan);
+    background: rgba(56, 189, 248, 0.1);
+    border-radius: 10px;
+    font-size: 22px;
+}
+
+.contact-card-label {
+    margin-bottom: 7px;
+    color: var(--cyan);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.contact-card-value {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.contact-card-action {
+    margin-top: 15px;
+    color: var(--muted);
+    font-size: 12px;
+    transition: color 0.3s ease;
+}
+
+.contact-card:hover .contact-card-action {
+    color: var(--cyan);
+}
+
+@media (max-width: 700px) {
+    .contact-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-card {
+        padding: 22px;
+    }
+}
